@@ -1,22 +1,113 @@
-html {
-  font-size: 14px;
-}
-
-@media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
-}
-
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
-}
-
-html {
-  position: relative;
-  min-height: 100%;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Segoe UI;
 }
 
 body {
-  margin-bottom: 60px;
+    background: #0f0f0f;
+    color: white;
+}
+
+.navbar {
+    height: 60px;
+    background: #161616;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #4da3ff;
+}
+
+.search {
+    width: 40%;
+}
+
+    .search input {
+        width: 100%;
+        padding: 8px;
+        border-radius: 6px;
+        border: none;
+        background: #222;
+        color: white;
+    }
+
+.container {
+    display: flex;
+    height: calc(100vh - 60px);
+}
+
+.sidebar {
+    width: 220px;
+    background: #141414;
+    padding-top: 20px;
+    border-right: 1px solid #2a2a2a;
+}
+
+    .sidebar a {
+        display: block;
+        padding: 14px 25px;
+        color: #ccc;
+        text-decoration: none;
+    }
+
+        .sidebar a:hover {
+            background: #222;
+            color: white;
+        }
+
+.rightbar {
+    width: 260px;
+    background: #141414;
+    border-left: 1px solid #2a2a2a;
+    padding: 20px;
+}
+
+.topic {
+    background: #1b1b1b;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+/* IMAGE POST */
+
+.image-post{
+padding:0;
+overflow:hidden;
+}
+
+/* HEADER */
+
+.image-post .card-header{
+padding:16px;
+}
+
+/* IMAGE */
+
+.post-image img{
+width:100%;
+display:block;
+object-fit:cover;
+max-height:420px;
+}
+
+/* CONTENT */
+
+.post-content{
+padding:16px;
+}
+
+/* ACTIONS */
+
+.image-post .card-actions{
+padding:0 16px 16px 16px;
+display:flex;
+gap:15px;
 }

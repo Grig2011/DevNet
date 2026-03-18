@@ -1,0 +1,108 @@
+﻿@model List<DevNet.Models.Quesion>
+
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Questions";
+}
+
+<link rel="stylesheet" href="~/css/Question.css" />
+
+<div class="questions-container">
+
+    <div class="questions-header">
+
+        <h1>Questions</h1>
+
+        <a asp-action="Add"
+           asp-controller="Question"
+           class="ask-btn">
+            Ask Question
+        </a>
+
+    </div>
+
+
+    @if (Model != null && Model.Any())
+    {
+        foreach (var question in Model)
+        {
+            <div class="question-card">
+
+                <div class="question-stats">
+
+                    <div class="stat">
+                        <span class="number">12</span>
+                        <span class="label">votes</span>
+                    </div>
+
+                    <div class="stat">
+                        <span class="number">4</span>
+                        <span class="label">answers</span>
+                    </div>
+
+                </div>
+
+
+                <div class="question-content">
+
+                    <h3 class="question-title">
+                        @question.Title
+                    </h3>
+
+                    <p class="question-text">
+                        @question.Content
+                    </p>
+
+
+                    <div class="tags">
+                        <span>#csharp</span>
+                        <span>#aspnet</span>
+                    </div>
+
+
+                    <div class="question-footer">
+
+                        <span class="author">
+                            DevNet
+                        </span>
+
+                        <span class="date">
+                            @question.CreatedAt.ToShortDateString()
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="question-actions">
+
+                    <a asp-action="Edit"
+                       asp-route-id="@question.Id"
+                       class="btn-edit">
+                        Edit
+                    </a>
+
+                    <form asp-action="Delete"
+                          asp-route-id="@question.Id"
+                          asp-controller="Question"
+                          method="post">
+
+                        <button type="submit"
+                                class="btn-delete">
+                            Delete
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+        }
+    }
+    else
+    {
+        <p class="no-questions">No questions yet.</p>
+    }
+
+</div>

@@ -3,12 +3,104 @@
   "WorkspaceRootPath": "C:\\Users\\gyega\\source\\repos\\DevNet\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\views\\post\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:views\\post\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\controllers\\questioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:controllers\\questioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\views\\question\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:views\\question\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\models\\quesion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:models\\quesion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\views\\chat\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:views\\chat\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\views\\question\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:views\\question\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\views\\question\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:views\\question\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\views\\post\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:views\\post\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\wwwroot\\css\\chat.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:wwwroot\\css\\chat.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\wwwroot\\css\\question.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:wwwroot\\css\\question.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\repasitories\\quesion\\quesionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:repasitories\\quesion\\quesionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\views\\topic\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:views\\topic\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\views\\topic\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:views\\topic\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\wwwroot\\css\\topic.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:wwwroot\\css\\topic.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\views\\post\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:views\\post\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\wwwroot\\css\\post-add-and-edit.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:wwwroot\\css\\post-add-and-edit.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\wwwroot\\css\\post-add-and-edit.css||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:wwwroot\\css\\post-add-and-edit.css||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\wwwroot\\css\\post.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:wwwroot\\css\\post.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\views\\post\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:views\\post\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\wwwroot\\css\\homepage.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:wwwroot\\css\\homepage.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\repasitories\\post\\ipost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:repasitories\\post\\ipost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -19,10 +111,6 @@
       "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:repasitories\\post\\postservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\repasitories\\post\\ipost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:repasitories\\post\\ipost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -31,36 +119,8 @@
       "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:views\\topic\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\wwwroot\\css\\topic.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:wwwroot\\css\\topic.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\views\\post\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:views\\post\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\views\\topic\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:views\\topic\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\wwwroot\\css\\post.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:wwwroot\\css\\post.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\views\\topic\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:views\\topic\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\controllers\\topiccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:controllers\\topiccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\models\\topic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -73,10 +133,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\middleware\\localizationmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:middleware\\localizationmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\views\\chat\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:views\\chat\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\repasitories\\topic\\itopic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -150,10 +206,6 @@
       "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:models\\chatroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\models\\quesion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:models\\quesion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -166,24 +218,12 @@
       "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\repasitories\\quesion\\quesionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:repasitories\\quesion\\quesionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\repasitories\\quesion\\iquesion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:repasitories\\quesion\\iquesion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\hubb\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:hubb\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\resources\\resource.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -204,6 +244,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\migrations\\20260201114703_noprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:migrations\\20260201114703_noprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|c:\\users\\gyega\\source\\repos\\devnet\\migrations\\20260317164528_nouserid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5E50944-BF48-4B53-8B2B-D17E3B82DBC3}|DevNet.csproj|solutionrelative:migrations\\20260317164528_nouserid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -213,131 +257,141 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 6,
               "Title": "Add.cshtml",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Post\\Add.cshtml",
               "RelativeDocumentMoniker": "Views\\Post\\Add.cshtml",
               "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Post\\Add.cshtml",
               "RelativeToolTip": "Views\\Post\\Add.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAtAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-01-28T17:27:09.707Z",
               "IsPinned": true
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Post\\Edit.cshtml",
-              "RelativeDocumentMoniker": "Views\\Post\\Edit.cshtml",
-              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Post\\Edit.cshtml",
-              "RelativeToolTip": "Views\\Post\\Edit.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-01T12:33:01.9Z",
-              "EditorCaption": ""
+              "DocumentIndex": 61,
+              "Title": "20260317164528_NoUserId.cs",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Migrations\\20260317164528_NoUserId.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260317164528_NoUserId.cs",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Migrations\\20260317164528_NoUserId.cs",
+              "RelativeToolTip": "Migrations\\20260317164528_NoUserId.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T16:45:28.72Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "PostController.cs",
-              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Controllers\\PostController.cs",
-              "RelativeDocumentMoniker": "Controllers\\PostController.cs",
-              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Controllers\\PostController.cs",
-              "RelativeToolTip": "Controllers\\PostController.cs",
-              "ViewState": "AgIAADMAAAAAAAAAAAAowE0AAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-28T17:24:05.304Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Post\\Index.cshtml",
-              "RelativeDocumentMoniker": "Views\\Post\\Index.cshtml",
-              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Post\\Index.cshtml*",
-              "RelativeToolTip": "Views\\Post\\Index.cshtml*",
-              "ViewState": "AgIAACQAAAAAAAAAAAAIwDAAAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-28T17:28:06.385Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
               "Title": "Edit.cshtml",
-              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Topic\\Edit.cshtml",
-              "RelativeDocumentMoniker": "Views\\Topic\\Edit.cshtml",
-              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Topic\\Edit.cshtml",
-              "RelativeToolTip": "Views\\Topic\\Edit.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA4AAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Question\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Question\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Question\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Question\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-01T11:51:17.754Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Topic.css",
-              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\wwwroot\\css\\Topic.css",
-              "RelativeDocumentMoniker": "wwwroot\\css\\Topic.css",
-              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\wwwroot\\css\\Topic.css",
-              "RelativeToolTip": "wwwroot\\css\\Topic.css",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-02-01T12:05:17.943Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "Controllers\\HomeController.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBoAAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-15T12:34:02.375Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "PostService.cs",
-              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Repasitories\\Post\\PostService.cs",
-              "RelativeDocumentMoniker": "Repasitories\\Post\\PostService.cs",
-              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Repasitories\\Post\\PostService.cs",
-              "RelativeToolTip": "Repasitories\\Post\\PostService.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBgAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-09T13:26:13.002Z"
+              "WhenOpened": "2026-03-17T16:39:23.761Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "IPost.cs",
-              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Repasitories\\Post\\IPost.cs",
-              "RelativeDocumentMoniker": "Repasitories\\Post\\IPost.cs",
-              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Repasitories\\Post\\IPost.cs",
-              "RelativeToolTip": "Repasitories\\Post\\IPost.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAAAAAAAAAAAA==",
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Question\\Add.cshtml",
+              "RelativeDocumentMoniker": "Views\\Question\\Add.cshtml",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Question\\Add.cshtml",
+              "RelativeToolTip": "Views\\Question\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T16:37:26.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Chat.css",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\wwwroot\\css\\Chat.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\Chat.css",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\wwwroot\\css\\Chat.css",
+              "RelativeToolTip": "wwwroot\\css\\Chat.css",
+              "ViewState": "AgIAADsAAAAAAAAAAAAuwF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-17T16:36:04.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Question\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Question\\Index.cshtml",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Question\\Index.cshtml",
+              "RelativeToolTip": "Views\\Question\\Index.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAFcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T16:28:14.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Quesion.cs",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Models\\Quesion.cs",
+              "RelativeDocumentMoniker": "Models\\Quesion.cs",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Models\\Quesion.cs",
+              "RelativeToolTip": "Models\\Quesion.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-09T13:15:08.898Z"
+              "WhenOpened": "2025-12-28T09:34:27.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Chat\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Chat\\Index.cshtml",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Chat\\Index.cshtml",
+              "RelativeToolTip": "Views\\Chat\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T12:35:55.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QuestionController.cs",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Controllers\\QuestionController.cs",
+              "RelativeDocumentMoniker": "Controllers\\QuestionController.cs",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Controllers\\QuestionController.cs",
+              "RelativeToolTip": "Controllers\\QuestionController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T16:24:05.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Question.css",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\wwwroot\\css\\Question.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\Question.css",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\wwwroot\\css\\Question.css",
+              "RelativeToolTip": "wwwroot\\css\\Question.css",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAuwJYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-17T16:35:17.965Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "Add.cshtml",
-              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Topic\\Add.cshtml",
-              "RelativeDocumentMoniker": "Views\\Topic\\Add.cshtml",
-              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Topic\\Add.cshtml",
-              "RelativeToolTip": "Views\\Topic\\Add.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAWAAAAAAAAAA==",
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACMAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-01T11:30:20.922Z"
+              "WhenOpened": "2026-01-16T13:15:07.152Z"
             },
             {
               "$type": "Document",
@@ -347,13 +401,133 @@
               "RelativeDocumentMoniker": "Views\\Topic\\Index.cshtml",
               "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Topic\\Index.cshtml",
               "RelativeToolTip": "Views\\Topic\\Index.cshtml",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-02-01T11:25:39.699Z"
             },
             {
               "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Post\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Post\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Post\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Post\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-01T12:33:01.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-15T12:33:46.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Topic.css",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\wwwroot\\css\\Topic.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\Topic.css",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\wwwroot\\css\\Topic.css",
+              "RelativeToolTip": "wwwroot\\css\\Topic.css",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAuwH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-02-01T12:05:17.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T13:17:39.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Topic\\Add.cshtml",
+              "RelativeDocumentMoniker": "Views\\Topic\\Add.cshtml",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Topic\\Add.cshtml",
+              "RelativeToolTip": "Views\\Topic\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-01T11:30:20.922Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 10,
+              "Title": "QuesionService.cs",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Repasitories\\Quesion\\QuesionService.cs",
+              "RelativeDocumentMoniker": "Repasitories\\Quesion\\QuesionService.cs",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Repasitories\\Quesion\\QuesionService.cs",
+              "RelativeToolTip": "Repasitories\\Quesion\\QuesionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T17:09:01.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Post-Add-And-Edit.css",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\wwwroot\\css\\Post-Add-And-Edit.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\Post-Add-And-Edit.css",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\wwwroot\\css\\Post-Add-And-Edit.css",
+              "RelativeToolTip": "wwwroot\\css\\Post-Add-And-Edit.css",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAuwFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-16T13:21:27.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Post-Add-And-Edit.css",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\wwwroot\\css\\Post-Add-And-Edit.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\Post-Add-And-Edit.css",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\wwwroot\\css\\Post-Add-And-Edit.css",
+              "RelativeToolTip": "wwwroot\\css\\Post-Add-And-Edit.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-16T13:23:01.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAuwGYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-02-01T12:02:59.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "homepage.css",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\wwwroot\\css\\homepage.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\homepage.css",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\wwwroot\\css\\homepage.css",
+              "RelativeToolTip": "wwwroot\\css\\homepage.css",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAuwLAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-16T13:08:31.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
@@ -365,7 +539,91 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Post\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Post\\Index.cshtml",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Post\\Index.cshtml",
+              "RelativeToolTip": "Views\\Post\\Index.cshtml",
+              "ViewState": "AgIAAE8AAAAAAAAAAADwvywAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-28T17:28:06.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Post.css",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\wwwroot\\css\\Post.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\Post.css",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\wwwroot\\css\\Post.css",
+              "RelativeToolTip": "wwwroot\\css\\Post.css",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAuwJQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-28T17:28:37.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IPost.cs",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Repasitories\\Post\\IPost.cs",
+              "RelativeDocumentMoniker": "Repasitories\\Post\\IPost.cs",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Repasitories\\Post\\IPost.cs",
+              "RelativeToolTip": "Repasitories\\Post\\IPost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T13:15:08.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PostService.cs",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Repasitories\\Post\\PostService.cs",
+              "RelativeDocumentMoniker": "Repasitories\\Post\\PostService.cs",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Repasitories\\Post\\PostService.cs",
+              "RelativeToolTip": "Repasitories\\Post\\PostService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T13:26:13.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T12:34:02.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Topic\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Topic\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Topic\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Topic\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-01T11:51:17.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PostController.cs",
+              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Controllers\\PostController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PostController.cs",
+              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Controllers\\PostController.cs",
+              "RelativeToolTip": "Controllers\\PostController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowE0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T17:24:05.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
               "Title": "TopicController.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Controllers\\TopicController.cs",
               "RelativeDocumentMoniker": "Controllers\\TopicController.cs",
@@ -377,31 +635,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Post.css",
-              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\wwwroot\\css\\Post.css",
-              "RelativeDocumentMoniker": "wwwroot\\css\\Post.css",
-              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\wwwroot\\css\\Post.css",
-              "RelativeToolTip": "wwwroot\\css\\Post.css",
-              "ViewState": "AgIAACoAAAAAAAAAAAAAADIAAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-01-28T17:28:37.566Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "site.css",
-              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\wwwroot\\css\\site.css",
-              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
-              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\wwwroot\\css\\site.css",
-              "RelativeToolTip": "wwwroot\\css\\site.css",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-02-01T12:02:59.586Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 60,
               "Title": "20260201114703_NoProfile.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Migrations\\20260201114703_NoProfile.cs",
               "RelativeDocumentMoniker": "Migrations\\20260201114703_NoProfile.cs",
@@ -413,7 +647,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 32,
               "Title": "LocalizationMiddleware.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Middleware\\LocalizationMiddleware.cs",
               "RelativeDocumentMoniker": "Middleware\\LocalizationMiddleware.cs",
@@ -425,7 +659,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 31,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
@@ -437,7 +671,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 30,
               "Title": "Topic.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Models\\Topic.cs",
               "RelativeDocumentMoniker": "Models\\Topic.cs",
@@ -449,19 +683,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Chat\\Index.cshtml",
-              "RelativeDocumentMoniker": "Views\\Chat\\Index.cshtml",
-              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Chat\\Index.cshtml",
-              "RelativeToolTip": "Views\\Chat\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-16T12:35:55.415Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 33,
               "Title": "ITopic.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Repasitories\\Topic\\ITopic.cs",
               "RelativeDocumentMoniker": "Repasitories\\Topic\\ITopic.cs",
@@ -473,7 +695,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 34,
               "Title": "TopicService.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Repasitories\\Topic\\TopicService.cs",
               "RelativeDocumentMoniker": "Repasitories\\Topic\\TopicService.cs",
@@ -485,7 +707,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 39,
               "Title": "ChatComment.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Models\\ChatComment.cs",
               "RelativeDocumentMoniker": "Models\\ChatComment.cs",
@@ -497,7 +719,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 37,
               "Title": "ChatMessage.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Models\\ChatMessage.cs",
               "RelativeDocumentMoniker": "Models\\ChatMessage.cs",
@@ -509,7 +731,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 36,
               "Title": "hub.js",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\wwwroot\\js\\hub.js",
               "RelativeDocumentMoniker": "wwwroot\\js\\hub.js",
@@ -521,7 +743,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 35,
               "Title": "IAnswer.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Repasitories\\Answer\\IAnswer.cs",
               "RelativeDocumentMoniker": "Repasitories\\Answer\\IAnswer.cs",
@@ -533,7 +755,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 40,
               "Title": "Answer.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Models\\Answer.cs",
               "RelativeDocumentMoniker": "Models\\Answer.cs",
@@ -545,7 +767,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 38,
               "Title": "ChatController.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Controllers\\ChatController.cs",
               "RelativeDocumentMoniker": "Controllers\\ChatController.cs",
@@ -557,7 +779,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 41,
               "Title": "Post.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Models\\Post.cs",
               "RelativeDocumentMoniker": "Models\\Post.cs",
@@ -569,7 +791,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 42,
               "Title": "Profile.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Models\\Profile.cs",
               "RelativeDocumentMoniker": "Models\\Profile.cs",
@@ -581,7 +803,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 58,
               "Title": "20260129122914_Init.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Migrations\\20260129122914_Init.cs",
               "RelativeDocumentMoniker": "Migrations\\20260129122914_Init.cs",
@@ -593,7 +815,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 43,
               "Title": "Microsoft.Common.CurrentVersion.targets",
               "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
@@ -605,7 +827,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 59,
               "Title": "20260129130125_Initt.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Migrations\\20260129130125_Initt.cs",
               "RelativeDocumentMoniker": "Migrations\\20260129130125_Initt.cs",
@@ -617,7 +839,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 44,
               "Title": "ApplicationUser.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Models\\ApplicationUser.cs",
               "RelativeDocumentMoniker": "Models\\ApplicationUser.cs",
@@ -629,7 +851,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 46,
               "Title": "Review.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Models\\Review.cs",
               "RelativeDocumentMoniker": "Models\\Review.cs",
@@ -641,7 +863,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 47,
               "Title": "NotificationType.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Models\\NotificationType.cs",
               "RelativeDocumentMoniker": "Models\\NotificationType.cs",
@@ -653,7 +875,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 48,
               "Title": "Notification.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Models\\Notification.cs",
               "RelativeDocumentMoniker": "Models\\Notification.cs",
@@ -665,7 +887,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 49,
               "Title": "Follow.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Models\\Follow.cs",
               "RelativeDocumentMoniker": "Models\\Follow.cs",
@@ -677,7 +899,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 45,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
@@ -689,7 +911,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 50,
               "Title": "ChatRoom.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Models\\ChatRoom.cs",
               "RelativeDocumentMoniker": "Models\\ChatRoom.cs",
@@ -701,7 +923,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 51,
               "Title": "ErrorViewModel.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Models\\ErrorViewModel.cs",
               "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
@@ -713,19 +935,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "Quesion.cs",
-              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Models\\Quesion.cs",
-              "RelativeDocumentMoniker": "Models\\Quesion.cs",
-              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Models\\Quesion.cs",
-              "RelativeToolTip": "Models\\Quesion.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-28T09:34:27.097Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 52,
               "Title": "20260129115707_Init.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Migrations\\20260129115707_Init.cs",
               "RelativeDocumentMoniker": "Migrations\\20260129115707_Init.cs",
@@ -737,7 +947,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 53,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
@@ -749,7 +959,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 54,
               "Title": "IQuesion.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Repasitories\\Quesion\\IQuesion.cs",
               "RelativeDocumentMoniker": "Repasitories\\Quesion\\IQuesion.cs",
@@ -761,19 +971,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
-              "Title": "QuesionService.cs",
-              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Repasitories\\Quesion\\QuesionService.cs",
-              "RelativeDocumentMoniker": "Repasitories\\Quesion\\QuesionService.cs",
-              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Repasitories\\Quesion\\QuesionService.cs",
-              "RelativeToolTip": "Repasitories\\Quesion\\QuesionService.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAkwCIAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-28T17:09:01.455Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 55,
               "Title": "ChatHub.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Hubb\\ChatHub.cs",
               "RelativeDocumentMoniker": "Hubb\\ChatHub.cs",
@@ -785,31 +983,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-15T12:33:46.405Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 45,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\gyega\\source\\repos\\DevNet\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAABwAAAAAAAAAAIBJwC4AAABlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-16T13:15:07.152Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 56,
               "Title": "Resource.Designer.cs",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\Resources\\Resource.Designer.cs",
               "RelativeDocumentMoniker": "Resources\\Resource.Designer.cs",
@@ -821,7 +995,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 57,
               "Title": "DevNet.csproj",
               "DocumentMoniker": "C:\\Users\\gyega\\source\\repos\\DevNet\\DevNet.csproj",
               "RelativeDocumentMoniker": "DevNet.csproj",

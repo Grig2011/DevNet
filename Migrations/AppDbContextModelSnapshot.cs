@@ -356,17 +356,12 @@ namespace DevNet.Migrations
                     b.Property<int?>("TopicId")
                         .HasColumnType("int");
 
-                    b.Property<int>("UserId")
-                        .HasColumnType("int");
-
                     b.Property<int>("ViewCount")
                         .HasColumnType("int");
 
                     b.HasKey("Id");
 
                     b.HasIndex("TopicId");
-
-                    b.HasIndex("UserId");
 
                     b.ToTable("Quesions");
                 });
@@ -628,14 +623,6 @@ namespace DevNet.Migrations
                     b.HasOne("DevNet.Models.Topic", null)
                         .WithMany("Quesions")
                         .HasForeignKey("TopicId");
-
-                    b.HasOne("DevNet.Models.Profile", "User")
-                        .WithMany()
-                        .HasForeignKey("UserId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
-                    b.Navigation("User");
                 });
 
             modelBuilder.Entity("DevNet.Models.Review", b =>

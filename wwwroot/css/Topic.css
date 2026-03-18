@@ -1,14 +1,125 @@
-﻿.topic-card {
-    border-radius: 15px;
+﻿.posts-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 15px;
+}
+
+/* CARD */
+
+.topic-card {
+    background: #1e1e1e;
+    border: none;
+    border-radius: 14px;
     overflow: hidden;
-    transition: 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    transition: 0.25s;
+    color: #e5e5e5;
+    min-height: 420px; /* make cards taller */
 }
 
     .topic-card:hover {
-        transform: scale(1.03);
+        transform: translateY(-5px);
+        box-shadow: 0 8px 22px rgba(0,0,0,0.45);
     }
 
+/* IMAGE */
+
+.topic-image-wrapper {
+    width: 100%;
+    height: 220px; /* taller image */
+    overflow: hidden;
+}
+
 .topic-img {
-    height: 200px;
+    width: 100%;
+    height: 100%;
     object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.topic-card:hover .topic-img {
+    transform: scale(1.05);
+}
+
+/* CARD BODY */
+
+.card-body {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* TITLE */
+
+.card-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #ffffff;
+}
+
+/* DESCRIPTION */
+
+.card-text {
+    color: #bdbdbd;
+    font-size: 14px;
+    line-height: 1.6;
+    flex-grow: 1; /* makes description stretch the card */
+    margin-bottom: 10px;
+}
+
+/* META INFO */
+
+.topic-meta {
+    font-size: 13px;
+    color: #9e9e9e;
+    margin-bottom: 10px;
+    display: flex;
+    gap: 6px;
+}
+
+/* BUTTONS */
+
+.topic-card .btn {
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.btn-warning {
+    background: #ffb300;
+    border: none;
+    color: #000;
+}
+
+    .btn-warning:hover {
+        background: #ffa000;
+    }
+
+.btn-danger {
+    background: #d32f2f;
+    border: none;
+}
+
+    .btn-danger:hover {
+        background: #b71c1c;
+    }
+
+/* RESPONSIVE */
+
+@media (max-width:768px) {
+
+    .topic-img {
+        height: 180px;
+    }
+
+    .card-title {
+        font-size: 18px;
+    }
+
+    .topic-card {
+        min-height: 360px;
+    }
 }

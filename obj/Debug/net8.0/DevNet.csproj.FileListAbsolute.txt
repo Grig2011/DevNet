@@ -133,12 +133,6 @@ C:\Users\gyega\source\repos\DevNet\obj\Debug\net8.0\scopedcss\projectbundle\DevN
 C:\Users\gyega\source\repos\DevNet\obj\Debug\net8.0\staticwebassets.build.json
 C:\Users\gyega\source\repos\DevNet\obj\Debug\net8.0\staticwebassets.development.json
 C:\Users\gyega\source\repos\DevNet\obj\Debug\net8.0\staticwebassets.build.endpoints.json
-C:\Users\gyega\source\repos\DevNet\obj\Debug\net8.0\staticwebassets\msbuild.DevNet.Microsoft.AspNetCore.StaticWebAssets.props
-C:\Users\gyega\source\repos\DevNet\obj\Debug\net8.0\staticwebassets\msbuild.DevNet.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
-C:\Users\gyega\source\repos\DevNet\obj\Debug\net8.0\staticwebassets\msbuild.build.DevNet.props
-C:\Users\gyega\source\repos\DevNet\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.DevNet.props
-C:\Users\gyega\source\repos\DevNet\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.DevNet.props
-C:\Users\gyega\source\repos\DevNet\obj\Debug\net8.0\staticwebassets.pack.json
 C:\Users\gyega\source\repos\DevNet\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 C:\Users\gyega\source\repos\DevNet\obj\Debug\net8.0\DevNet.csproj.Up2Date
 C:\Users\gyega\source\repos\DevNet\obj\Debug\net8.0\DevNet.dll
@@ -154,3 +148,10 @@ C:\Users\gyega\source\repos\DevNet\bin\Debug\net8.0\Microsoft.Extensions.ObjectP
 C:\Users\gyega\source\repos\DevNet\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
 C:\Users\gyega\source\repos\DevNet\bin\Debug\net8.0\Newtonsoft.Json.dll
 C:\Users\gyega\source\repos\DevNet\bin\Debug\net8.0\System.Net.WebSockets.WebSocketProtocol.dll
+C:\Users\gyega\source\repos\DevNet\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\gyega\source\repos\DevNet\obj\Debug\net8.0\DevNet.sourcelink.json
+C:\Users\gyega\source\repos\DevNet\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\gyega\source\repos\DevNet\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\gyega\source\repos\DevNet\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\gyega\source\repos\DevNet\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\gyega\source\repos\DevNet\obj\Debug\net8.0\swae.build.ex.cache

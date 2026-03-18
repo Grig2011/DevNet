@@ -1,32 +1,132 @@
 ﻿@{
     ViewData["Title"] = "Home Page";
-    var currentCulture = Context.Request.Cookies["UserCulture"] ?? "en";
 }
+<link rel="stylesheet" href="~/css/homepage.css" />
 
-    <h1>@AppRes.Welcome</h1>
+<div class="home-container">
 
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+    <!-- MAIN FEED -->
+
+    <main class="feed">
+
+        <div class="feed-header">
+            <h1>Home</h1>
+            <form asp-action="Add" asp-controller="Post">
+            <button type="submit" class="btn-primary">Create Post</button>
+            </form>
+        </div>
+
+
+        <!-- POST CARD -->
+
+        <article class="md-card">
+
+            <div class="card-header">
+                <div class="avatar">G</div>
+
+                <div>
+                    <div class="username">Grig</div>
+                    <div class="time">2 hours ago</div>
+                </div>
+
+            </div>
+
+            <h2 class="post-title">How to optimize C++ code?</h2>
+
+            <p class="post-text">
+                I want to make my algorithm faster. What are the best optimization
+                techniques used in modern C++?
+            </p>
+
+            <div class="tags">
+                <span>#cpp</span>
+                <span>#performance</span>
+            </div>
+
+            <div class="card-actions">
+                <button>👍 12</button>
+                <button>💬 4</button>
+                <button>🔗 Share</button>
+            </div>
+
+        </article>
+
+
+
+        <!-- POST CARD -->
+
+        <article class="md-card">
+
+            <div class="card-header">
+
+                <div class="avatar">A</div>
+
+                <div>
+                    <div class="username">Alex</div>
+                    <div class="time">5 hours ago</div>
+                </div>
+
+            </div>
+
+            <h2 class="post-title">Best Python library for AI?</h2>
+
+            <p class="post-text">
+                Should I learn TensorFlow or PyTorch first if I want to build
+                machine learning models?
+            </p>
+
+            <div class="tags">
+                <span>#python</span>
+                <span>#ai</span>
+            </div>
+
+            <div class="card-actions">
+                <button>👍 25</button>
+                <button>💬 10</button>
+                <button>🔗 Share</button>
+            </div>
+
+        </article>
+
+    </main>
+
+
+    <!-- RIGHT PANEL -->
+
+    <aside class="right-panel">
+
+        <div class="panel-card">
+
+            <h3>Trending Topics</h3>
+
+            <ul>
+                <li>#javascript</li>
+                <li>#python</li>
+                <li>#cplusplus</li>
+                <li>#webdev</li>
+                <li>#machinelearning</li>
+            </ul>
+
+        </div>
+
+
+        <div class="panel-card">
+
+            <h3>Top Developers</h3>
+
+            <ul>
+                <li>Alex • 1250 rep</li>
+                <li>Maria • 990 rep</li>
+                <li>Daniel • 870 rep</li>
+            </ul>
+
+        </div>
+
+    </aside>
+
 </div>
 
-<form asp-controller="Home" asp-action="ChangeLanguage" method="POST" style="margin: 0 10px;">
 
-    <select style="border:none;cursor:pointer; background-color:#000;; color:white;" name="lang" onchange="this.form.submit()">
-        @if (currentCulture == "en")
-        {
-            <option value="en" style="cursor:pointer !important;" selected>English</option>
-        }
-        else
-        {
-            <option value="en" style="cursor:pointer !important;">English</option>
-        }
-        @if (currentCulture == "hy-AM")
-        {
-            <option value="hy-AM" style="cursor:pointer !important;" selected>Հայերեն</option>
-        }
-        else
-        {
-            <option value="hy-AM" style="cursor:pointer !important;">Հայերեն</option>
-        }
-       
-    </select>
-</form>
+<!-- FLOATING BUTTON -->
+
+<button class="fab">+</button>
